@@ -28,15 +28,28 @@ Windows may show a blue warning the first time, because the game isn't signed. I
 
 The **Rules** button in the game explains everything else.
 
-## Play with friends
+## Play online
 
 ![The waiting room](pictures/waiting-room.jpg)
 
-1. One of you chooses **Host a match** and sends the code to the others.
-2. The others choose **Join a match** and type the code.
-3. Everyone picks a faction, and the host starts. The computer plays the empty seats.
+**With friends:** choose **Host a match** and send them the code. They choose **Join a match** and type it.
 
-- You have 20 seconds for each move.
+**With everyone:** when you host, set **Who can join** to **Everyone**. Your match then appears in the list under **Join a match**. You can also let people join after the start, in place of a computer.
+
+![The open matches](pictures/join.jpg)
+
+- The computer plays the empty seats.
+- You have 30 seconds for each move. A clock shows the last 20.
 - If you lose the connection, choose **Join a match** again to get your seat back.
-- If the host leaves, the match ends.
+- If the host leaves, another player becomes the host and the match goes on.
+- The host can remove a player by clicking their name. Whoever doesn't play for 2 turns has to leave too, but both can come back.
 - Everyone needs the same version of the game.
+- In public matches you may meet people you don't know, and they choose their own names.
+
+## What's new in 1.1
+
+- Public matches, and joining after the start.
+- The match goes on when the host leaves or somebody loses the connection.
+- The whole table fits on laptop screens.
+- New hand-drawn effects, and rules with more goblin in them.
+- Fixed: running out of time while using Chaos Magic could stop an online match.
