@@ -53,6 +53,12 @@ The **Rules** button in the game explains everything else.
 - Everyone needs the same version of the game. If somebody can't join, download it again from this page.
 - In public matches you may meet people you don't know, and they choose their own names.
 
+## What's new in 1.4.4
+
+- A chat in the waiting room, with a color for each player. It hides links and most swear words, and stops spam.
+- A round X on the first screen closes the game.
+- More kinds of wooden buttons.
+
 ## What's new in 1.4.3
 
 - Twice as many Mercenaries, so the pile lasts the whole match.
