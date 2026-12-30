@@ -46,6 +46,10 @@ The **Rules** button in the game explains everything else.
 - Everyone needs the same version of the game.
 - In public matches you may meet people you don't know, and they choose their own names.
 
+## What's new in 1.2
+
+- The fireball is a quick, bright shot with sparks.
+
 ## What's new in 1.1
 
 - Public matches, and joining after the start.
