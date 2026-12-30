@@ -10,13 +10,7 @@ A deck-building card game for 1 to 4 players. Play alone against the computer, o
 
 ## Watch it (49 seconds)
 
-
 https://github.com/user-attachments/assets/109e43dc-f5d9-481c-84aa-086193a8ee29
-
-
-[![Watch the gameplay video](pictures/video.jpg)](https://github.com/Hikeda-ya/goblin-siege/raw/main/gameplay.mp4)
-
-Click the picture to download the video (10 MB).
 
 ![A Dragon breaks the Wall](pictures/attack.jpg)
 
