@@ -1,5 +1,7 @@
 # Goblin Siege
 
+> **🚧 Alpha test:** the game is still being made. Expect bugs, and expect cards, rules and art to change.
+
 A whole bunch of goblin factions are fighting over a human city. Each one attacks its own side of the Wall and sabotages the others, while the humans fight back.
 
 A deck-building card game for 1 to 4 players. Play alone against the computer, or online with friends.
