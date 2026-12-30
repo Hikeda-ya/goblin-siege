@@ -53,6 +53,11 @@ The **Rules** button in the game explains everything else.
 - Everyone needs the same version of the game.
 - In public matches you may meet people you don't know, and they choose their own names.
 
+## What's new in 1.4.1
+
+- Coins jump from the card and drop on your Sabotage when you gain it.
+- Quieter coins, and a softer sound for drawing cards.
+
 ## What's new in 1.4
 
 - Sounds for everything that moves, with a button to change the volume.
