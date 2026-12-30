@@ -43,10 +43,17 @@ The **Rules** button in the game explains everything else.
 - The computer plays the empty seats.
 - You have 30 seconds for each move. A clock shows the last 20.
 - If you lose the connection, choose **Join a match** again to get your seat back.
+- To leave a match, press **Exit**. The computer plays for you until you come back.
 - If the host leaves, another player becomes the host and the match goes on.
 - The host can remove a player by clicking their name. Whoever doesn't play for 2 turns has to leave too, but both can come back.
 - Everyone needs the same version of the game.
 - In public matches you may meet people you don't know, and they choose their own names.
+
+## What's new in 1.4
+
+- Sounds for everything that moves, with a button to change the volume.
+- You can leave a match without closing the game. Online, the computer plays for you, and you can come back.
+- The computer players now use every Mercenary.
 
 ## What's new in 1.3
 
