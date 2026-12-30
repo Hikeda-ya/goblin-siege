@@ -50,8 +50,13 @@ The **Rules** button in the game explains everything else.
 - To leave a match, press **Exit**. The computer plays for you until you come back.
 - If the host leaves, another player becomes the host and the match goes on.
 - The host can remove a player by clicking their name. Whoever doesn't play for 2 turns has to leave too, but both can come back.
-- Everyone needs the same version of the game.
+- Everyone needs the same version of the game. If somebody can't join, download it again from this page.
 - In public matches you may meet people you don't know, and they choose their own names.
+
+## What's new in 1.4.2
+
+- If you and the host have different versions, the game tells you who has to update, with a button to download it.
+- A real playing card for the card sound.
 
 ## What's new in 1.4.1
 
