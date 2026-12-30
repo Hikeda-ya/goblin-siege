@@ -53,6 +53,12 @@ The **Rules** button in the game explains everything else.
 - Everyone needs the same version of the game. If somebody can't join, download it again from this page.
 - In public matches you may meet people you don't know, and they choose their own names.
 
+## What's new in 1.4.3
+
+- Twice as many Mercenaries, so the pile lasts the whole match.
+- Point at your deck to see how many cards are left. Clicking it no longer draws a card.
+- The villagers shout and bang their tools.
+
 ## What's new in 1.4.2
 
 - If you and the host have different versions, the game tells you who has to update, with a button to download it.
