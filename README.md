@@ -46,6 +46,13 @@ The **Rules** button in the game explains everything else.
 - Everyone needs the same version of the game.
 - In public matches you may meet people you don't know, and they choose their own names.
 
+## What's new in 1.3
+
+- The Squire puts up two shields of 2 instead of one of 3.
+- The abilities of the Merchant and the Chaos Preacher cost 1 instead of 2.
+- The Trooper and the Crossbowman are now the same in every faction.
+- All event cards that roll a die show the white die.
+
 ## What's new in 1.2
 
 - The fireball is a quick, bright shot with sparks.
