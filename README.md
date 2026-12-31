@@ -57,6 +57,10 @@ The **Rules** button in the game explains everything else.
 
 Press **Report a bug** on the first page. It sends the game's log: errors, the moves of your last matches and what kind of computer you have. Names, codes and chat aren't in it. You can read it before you send it, and nothing is sent unless you press **Send**.
 
+## What's new in 1.5.2
+
+- New how-to-play page: real pictures of the game, simple symbols and very short phrases, in English and Spanish.
+
 ## What's new in 1.5.1
 
 - Report a bug from the first page. A goblin thanks you for it.
