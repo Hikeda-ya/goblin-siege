@@ -4,7 +4,7 @@
 
 A whole bunch of goblin factions are fighting over a human city. Each one attacks its own side of the Wall and sabotages the others, while the humans fight back.
 
-A deck-building card game for 1 to 4 players. Play alone against the computer, or online with friends.
+A deck-building card game for 1 to 4 players. Play alone against the computer, or online with friends, in English or Spanish.
 
 ## [⬇ Download for Windows](https://github.com/Hikeda-ya/goblin-siege/releases/latest/download/Goblin-Siege.zip)
 
@@ -45,13 +45,22 @@ The **Rules** button in the game explains everything else.
 ![The open matches](pictures/join.jpg)
 
 - The computer plays the empty seats.
-- You have 30 seconds for each move. A clock shows the last 20.
+- You have 40 seconds for each move. A clock shows the last 30.
 - If you lose the connection, choose **Join a match** again to get your seat back.
 - To leave a match, press **Exit**. The computer plays for you until you come back.
 - If the host leaves, another player becomes the host and the match goes on.
 - The host can remove a player by clicking their name. Whoever doesn't play for 2 turns has to leave too, but both can come back.
 - Everyone needs the same version of the game. If somebody can't join, download it again from this page.
 - In public matches you may meet people you don't know, and they choose their own names.
+
+## What's new in 1.5
+
+- The whole game is in English and Spanish. Click a flag before the match to choose. Players with different languages can play together.
+- Double-click a Mercenary to hire it.
+- 40 seconds for each move, with a heartbeat for the last 10.
+- The Strength of the opponents' Goblins is easier to read.
+- Cards move less when you point at them.
+- New wooden buttons.
 
 ## What's new in 1.4.4
 
