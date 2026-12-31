@@ -53,6 +53,15 @@ The **Rules** button in the game explains everything else.
 - Everyone needs the same version of the game. If somebody can't join, download it again from this page.
 - In public matches you may meet people you don't know, and they choose their own names.
 
+## Found a bug?
+
+Press **Report a bug** on the first page. It sends the game's log: errors, the moves of your last matches and what kind of computer you have. Names, codes and chat aren't in it. You can read it before you send it, and nothing is sent unless you press **Send**.
+
+## What's new in 1.5.1
+
+- Report a bug from the first page. A goblin thanks you for it.
+- Roha and Arias have their right names in Spanish: Roha la Oportunista and Arias la Cauta.
+
 ## What's new in 1.5
 
 - The whole game is in English and Spanish. Click a flag before the match to choose. Players with different languages can play together.
