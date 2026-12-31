@@ -1,6 +1,10 @@
 # Goblin Siege
 
 > **🚧 Alpha test:** the game is still being made. Expect bugs, and expect cards, rules and art to change.
+>
+> **🤖 AI assistance:** the code of this game is made with AI assistance.
+>
+> **🎨 Artists wanted:** the images are placeholders. I am currently looking for real artists. If you are interested, [send me a link to your portfolio](https://github.com/Hikeda-ya/goblin-siege/issues/new?title=My%20portfolio) and I will look at it (you need a GitHub account).
 
 A whole bunch of goblin factions are fighting over a human city. Each one attacks its own side of the Wall and sabotages the others, while the humans fight back.
 
@@ -56,6 +60,10 @@ The **Rules** button in the game explains everything else.
 ## Found a bug?
 
 Press **Report a bug** on the first page. It sends the game's log: errors, the moves of your last matches and what kind of computer you have. Names, codes and chat aren't in it. You can read it before you send it, and nothing is sent unless you press **Send**.
+
+## What's new in 1.5.4
+
+- **Normal is easier:** the computer plays fewer cards, makes more mistakes and blocks you much less. Hard and Hardest are the same as before.
 
 ## What's new in 1.5.3
 
