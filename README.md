@@ -44,7 +44,7 @@ The **Rules** button in the game explains everything else.
 
 ![The open matches](pictures/join.jpg)
 
-- The computer plays the empty seats.
+- The computer plays the empty seats. The host chooses how well: Normal, Hard or Hardest.
 - You have 40 seconds for each move. A clock shows the last 30.
 - If you lose the connection, choose **Join a match** again to get your seat back.
 - To leave a match, press **Exit**. The computer plays for you until you come back.
@@ -56,6 +56,12 @@ The **Rules** button in the game explains everything else.
 ## Found a bug?
 
 Press **Report a bug** on the first page. It sends the game's log: errors, the moves of your last matches and what kind of computer you have. Names, codes and chat aren't in it. You can read it before you send it, and nothing is sent unless you press **Send**.
+
+## What's new in 1.5.3
+
+- **Three difficulties:** Normal, Hard and Hardest. Choose with the **Computer** button before the match. Online, the host chooses for everyone.
+- **A smarter computer:** it hires fewer Mercenaries and uses its cards and Sabotage better. On Hardest it also goes for combos.
+- **Fair online:** the computer goes after whoever is closest to winning, a person or a computer.
 
 ## What's new in 1.5.2
 
