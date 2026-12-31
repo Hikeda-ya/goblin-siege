@@ -49,7 +49,7 @@ The **Rules** button in the game explains everything else.
 ![The open matches](pictures/join.jpg)
 
 - The computer plays the empty seats. The host chooses how well: Normal, Hard or Hardest.
-- You have 40 seconds for each move. A clock shows the last 30.
+- You have 40 seconds for each move. A clock shows the last 30, and another one shows how long the player you are waiting for has left.
 - If you lose the connection, choose **Join a match** again to get your seat back.
 - To leave a match, press **Exit**. The computer plays for you until you come back.
 - If the host leaves, another player becomes the host and the match goes on.
@@ -60,6 +60,14 @@ The **Rules** button in the game explains everything else.
 ## Found a bug?
 
 Press **Report a bug** on the first page. It sends the game's log: errors, the moves of your last matches and what kind of computer you have. Names, codes and chat aren't in it. You can read it before you send it, and nothing is sent unless you press **Send**.
+
+## What's new in 1.5.5
+
+- **Double-click to play:** a card in your hand goes to the Reserve, and a Goblin that has waited goes to the Siege. Dragging still works.
+- **Right-click to trash** a card in your hand. You can still drag the last one back.
+- **The places light up** where the card you are holding can go.
+- **Click a Trash,** yours or an opponent's, to see the recent moves next to its cards.
+- **Online, a clock** over the field of the player you are waiting for shows how long they have left.
 
 ## What's new in 1.5.4
 
