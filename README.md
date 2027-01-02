@@ -12,9 +12,9 @@ A deck-building card game for 1 to 4 players. Play alone against the computer, o
 
 ## [⬇ Download for Windows](https://github.com/Hikeda-ya/goblin-siege/releases/latest/download/Goblin-Siege.zip)
 
-## [⬇ Early test for Android phones](https://github.com/Hikeda-ya/goblin-siege/releases/download/android-test-1/Goblin-Siege.apk)
+## [⬇ Early test for Android phones](https://github.com/Hikeda-ya/goblin-siege/releases/download/android-test-2/Goblin-Siege.apk)
 
-This is the first version for phones. The table slides and zooms, but the menus and small buttons are not made for fingers yet. Phones can't play online with PCs for now.
+This is the second test for phones, made for fingers: drag, pinch and swipe the table, and pull the cards. The menus and small buttons come later. Phones can't play online with PCs for now.
 
 1. Open this page on your phone and tap the link above.
 2. Open the downloaded file. Android asks if you allow installing apps from your browser: allow it, then choose **Install**.
